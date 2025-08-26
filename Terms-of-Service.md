@@ -1,3 +1,9 @@
+---
+title: Terms of Service
+permalink: /policies/terms-of-service/
+---
+
+
 Effective Date: 26/08/2025
 Owner: M3 Trust, Uwe Streiber, based in Germany.
 
